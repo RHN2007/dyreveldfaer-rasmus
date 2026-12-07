@@ -17,4 +17,5 @@
     display: flex;
     flex-direction: column;
     gap: 3rem;
+    white-space: pre-line; /* gør at linebreaks faktisk virker https://stackoverflow.com/questions/39325414/line-break-in-html-with-n */
 }
