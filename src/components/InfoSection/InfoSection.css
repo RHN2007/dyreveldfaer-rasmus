@@ -1,0 +1,20 @@
+.information {
+    margin-inline: 4rem;
+}
+
+.information__list {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 2rem;
+}
+
+.information__list__item {
+    color: var(--primary-color);
+    min-height: clamp(20rem, 35rem, 40rem);
+    background-color: white;
+    border-radius: 2rem;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}

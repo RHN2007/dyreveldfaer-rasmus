@@ -1,6 +1,7 @@
 import HeroSection from "@/components/HeroSection/HeroSection";
 import { cacheLife } from "next/cache";
 import fetchData from "@/hooks/fetchData"
+import InfoSection from "@/components/InfoSection/InfoSection";
 
 export default async function HomePage() {
 
@@ -13,6 +14,7 @@ export default async function HomePage() {
     <>
       <main>
         <HeroSection imgSrc={heroData.asset} title={heroData.title} content={heroData.content}/>
+        <InfoSection/>
       </main>
     </>
   )

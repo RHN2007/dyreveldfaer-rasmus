@@ -1,11 +1,10 @@
 .header {
     color: var(--primary-color);
-    padding-block: 2rem;
-    padding-inline: 4rem;
+    margin-block: 2rem;
+    margin-inline: 4rem;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    height: 5rem;
 }
 
 .header__logo {
@@ -29,4 +28,6 @@
 
 .navigation__list__item .active {
     text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 1rem;
 }
