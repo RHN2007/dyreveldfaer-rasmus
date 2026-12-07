@@ -1,5 +1,8 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import Image from "next/image";
+import Logo from "@content/logo.png"
+import Link from "next/link";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -25,11 +28,63 @@ export default function RootLayout({ children }) {
       <body className="min-h-full flex flex-col">
         <header>
           <div>
-            
+            <Image alt="Logo" src={Logo}></Image>
+            <p>Foreningen for Dyrevelfærd</p>
           </div>
+          <nav>
+            <ul>
+              <li>
+                <Link href="/">
+                  <p>Hjem</p>
+                </Link>
+              </li>
+
+              <li>
+                <Link href="/Volunteer">
+                  <p>Bliv frivillig</p>
+                </Link>
+              </li>
+
+              <li>
+                <Link href="/">
+                  <p>Adopter et dyr</p>
+                </Link>
+              </li>
+
+            </ul>
+          </nav>
         </header>
         {children}
-        </body>
+        <footer>
+          <div>
+            <h6>Kontakt</h6>
+            <address> {/* muligvis en UL istedet for en masse p tags? */}
+              <p>Torvesøvej 22, 1</p>
+              <p>1131 København K</p>
+              <p>CVR: 22446187</p>
+              <p>Husk at du kan få fradrag for donationer op til 16.600 kr.</p>
+            </address>
+          </div>
+          <div>
+            <h6>Partnere</h6>
+            <ul>
+              <li>
+                <p>Anima</p>
+              </li>
+              <li>
+                <p>World Animal Protection</p>
+              </li>
+              <li>
+                <p>Fødevarestyrelsen</p>
+              </li>
+              <li>
+                <p>Faktalink</p>
+              </li>
+            </ul>
+            <small>© 2024 - Foreningen for Dyrevelfærd</small>
+          </div>
+        </footer>
+      </body>
     </html>
   );
 }
