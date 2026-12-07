@@ -1,0 +1,32 @@
+.header {
+    color: var(--primary-color);
+    padding-block: 2rem;
+    padding-inline: 4rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 5rem;
+}
+
+.header__logo {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.header__logo img {
+    height: 2.5rem;
+    width: 2.5rem;
+}
+
+.navigation__list {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+}
+
+.navigation__list__item .active {
+    text-decoration: underline;
+}
