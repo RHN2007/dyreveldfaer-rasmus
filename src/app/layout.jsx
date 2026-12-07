@@ -1,9 +1,6 @@
-import { Inter } from "next/font/google";
+import {Inter } from "next/font/google";
 import "./globals.css";
-import Image from "next/image";
-import Logo from "@content/logo.png"
-import Link from "next/link";
-
+import Header from "@/components/Header/Header";
 
 const InterSans = Inter({
   variable: "--font-inter",
@@ -22,34 +19,7 @@ export default function RootLayout({ children }) {
       className={`${InterSans.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
-        <header>
-          <div>
-            <Image alt="Logo" src={Logo}></Image>
-            <p>Foreningen for Dyrevelfærd</p>
-          </div>
-          <nav>
-            <ul>
-              <li>
-                <Link href="/">
-                  <p>Hjem</p>
-                </Link>
-              </li>
-
-              <li>
-                <Link href="/Volunteer">
-                  <p>Bliv frivillig</p>
-                </Link>
-              </li>
-
-              <li>
-                <Link href="/">
-                  <p>Adopter et dyr</p>
-                </Link>
-              </li>
-
-            </ul>
-          </nav>
-        </header>
+        <Header />
         {children}
         <footer>
           <div>
