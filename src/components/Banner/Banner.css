@@ -5,7 +5,6 @@
     background-color: var(--primary-color);
     height: clamp(15rem, 20rem, 25rem);
     border-radius: 2rem;
-    margin-inline: 4rem;
     margin-block-end: 3rem;
 }
 

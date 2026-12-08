@@ -12,7 +12,7 @@ export default async function InfoSection () {
             <ul className="information__list">
                 {data.map((item) => {
                     return (
-                        <InfoCard title={item.title} content={item.content} key={item.title} />
+                        <InfoCard title={item.title} content={item.content} key={item.title} classname={"information"} />
                     )
                 })}
             </ul>

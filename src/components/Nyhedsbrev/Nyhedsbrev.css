@@ -1,6 +1,5 @@
 .newsletter {
     border-radius: 2rem;
-    margin-inline: 4rem;
     padding: 2rem;
     background-color: var(--secondary-color);
     display: grid;

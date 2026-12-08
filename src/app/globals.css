@@ -61,7 +61,7 @@ body {
 }
 
 .main {
-    margin-inline: 2rem;
+    margin-inline: 4rem;
     display: flex;
     flex-direction: column;
     gap: 2.5rem;

@@ -1,6 +1,5 @@
 .hero {
     background-color: var(--secondary-color);
-    margin-inline: 4rem;
     display: grid;
     grid-template-columns: 1fr 1fr;
     border-radius: 2rem;
