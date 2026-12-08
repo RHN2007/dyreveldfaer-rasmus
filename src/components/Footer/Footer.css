@@ -1,0 +1,26 @@
+.footer {
+    color: var(--background-color);
+    background-color: var(--primary-color);
+    padding-inline: 6rem;
+    padding-block: 3rem;
+    display: flex;
+    flex-direction: column;
+    gap: 10rem;
+    min-height: clamp(15rem, 20rem, 25rem);
+    font-size: 1rem;
+
+    h6 {
+        font-size: 1.125rem;
+        margin-bottom: 1rem;
+    }
+}
+
+.footer__wrapper {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+}
+
+.footer__contact {
+    display: flex;
+    flex-direction: column;
+}

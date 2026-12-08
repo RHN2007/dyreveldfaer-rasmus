@@ -1,11 +1,12 @@
 .banner {
     color: white;
-    margin-inline: 4rem;
     display: grid;
     grid-template-columns: 1.5fr 1fr;
     background-color: var(--primary-color);
     height: clamp(15rem, 20rem, 25rem);
     border-radius: 2rem;
+    margin-inline: 4rem;
+    margin-block-end: 3rem;
 }
 
 .banner__text {

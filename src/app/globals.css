@@ -59,3 +59,10 @@ body {
   color: var(--foreground);
   font-family: var(--font-inter), sans-serif;
 }
+
+.main {
+    margin-inline: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+}

@@ -13,7 +13,7 @@ export default async function HomePage() {
 
   return (
     <>
-      <main>
+      <main className="main">
         <HeroSection imgSrc={heroData.asset} title={heroData.title} content={heroData.content}/>
         <InfoSection/>
         <Nyhedsbrev />
