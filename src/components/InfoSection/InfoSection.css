@@ -9,6 +9,7 @@
 }
 
 .information__list__item {
+    border: 1px solid var(--secondary-color);
     color: var(--primary-color);
     min-height: clamp(20rem, 35rem, 40rem);
     background-color: white;
