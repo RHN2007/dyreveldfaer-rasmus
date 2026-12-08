@@ -1,4 +1,4 @@
-import {Inter } from "next/font/google";
+import { Inter } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header/Header";
 
@@ -50,8 +50,8 @@ export default function RootLayout({ children }) {
                 <p>Faktalink</p>
               </li>
             </ul>
-            <small>© 2024 - Foreningen for Dyrevelfærd</small>
           </div>
+          <small>© 2024 - Foreningen for Dyrevelfærd</small>
         </footer>
       </body>
     </html>

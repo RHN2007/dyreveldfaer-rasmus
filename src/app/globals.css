@@ -51,10 +51,11 @@ a {
 :root {
   --primary-color: #193F32;
   --secondary-color: #E6EDDF;
+  --background-color: #F7F6EF;
 }
 
 body {
-  background-color: #F7F6EF;
+  background-color: var(--background-color);
   color: var(--foreground);
   font-family: var(--font-inter), sans-serif;
 }

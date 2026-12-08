@@ -1,5 +1,40 @@
 .banner {
+    color: white;
     margin-inline: 4rem;
     display: grid;
     grid-template-columns: 1.5fr 1fr;
+    background-color: var(--primary-color);
+    height: clamp(15rem, 20rem, 25rem);
+    border-radius: 2rem;
+}
+
+.banner__text {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+
+    h1, h2, h3, h4, h5, h6 {
+        font-size: 3rem;
+    }
+
+    p {
+        max-width: 50%;
+        line-height: 2rem;
+        font-size: 1.2rem;
+    }
+}
+
+.banner__figure {
+    min-height: 0; /* DET HER FIKSER PROBLEMET HVIS BILLEDET FLYDER OVER! */
+    width: 100%;
+    height: 100%;
+}
+
+.banner__figure img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-top-right-radius: 2rem;
+    border-bottom-right-radius: 2rem;
 }
