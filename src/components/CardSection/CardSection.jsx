@@ -1,4 +1,5 @@
 import InfoCard from "../InfoCard/InfoCard"
+import './CardSection.css'
 
 export default function CardSection ({level, sectionHeading, data, classname}) {
     const Heading = `h${level}`
