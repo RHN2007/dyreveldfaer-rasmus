@@ -3,8 +3,7 @@
     display: grid;
     grid-template-columns: 1.5fr 1fr;
     background-color: var(--primary-color);
-    min-height: 20rem;
-    height: auto;
+    height: clamp(15rem, 20rem, 20rem);
     border-radius: 2rem;
     margin-block-end: 3rem;
     overflow: hidden;

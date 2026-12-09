@@ -3,6 +3,15 @@
 .cardSectionShared {
     display: flex;
     flex-direction: column;
+
+}
+
+.adopt__heading, .volunteer__heading {
+    align-items: center;
+
+    h2 {
+        font-size: 2rem;
+    }
 }
 
 .cardSectionShared__list {
@@ -39,12 +48,29 @@
 
 /* VOLUNTEER SPECIFIC STYLING */
 
+.volunteer {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.volunteer__heading {
+    padding: 1rem;
+}
+
 .volunteer__list__item {
     min-height: clamp(25rem, 40rem, 50rem);
 
     h1, h2, h3, h4, h5, h6 {
+        padding-block: 0.5rem;
         text-transform: uppercase;
     }
+}
+
+.volunteer__list__item__content {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
 }
 
 .volunteer__list__item__extra {

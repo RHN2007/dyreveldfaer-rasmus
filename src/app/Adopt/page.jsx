@@ -9,7 +9,7 @@ export default async function AdoptPage() {
         <>
             <main className="main">
                 <Banner index={"3"} level={"1"} />
-                <CardSection classname={"adopt"} data={data} level={"3"} sectionHeading={"Dyr hos os"} />
+                <CardSection classname={"adopt"} data={data} level={"2"} sectionHeading={"Dyr hos os"} />
                 <Nyhedsbrev />
                 <Banner index={"2"} level={"4"} />
             </main>
