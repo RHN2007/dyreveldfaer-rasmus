@@ -3,7 +3,7 @@
     padding: 2rem;
     background-color: var(--secondary-color);
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 31.25rem), 1fr)); 
     align-items: center;
     min-height: clamp(12.5rem, 15rem, 17.5rem);
 }
@@ -26,6 +26,8 @@
 
 .newsletter__form {
     display: flex;
+    flex-wrap: wrap;
+    min-width: 0;
     gap: 1rem;
 
     input {

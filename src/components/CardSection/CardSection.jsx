@@ -1,20 +1,21 @@
-import InfoCard from "../InfoCard/InfoCard"
-import './CardSection.css'
 
-export default function CardSection ({level, sectionHeading, data, classname}) {
+import './CardSection.css'
+import CardSectionList from "./CardSectionList/CardSectionList"
+
+export default function CardSection({ level, sectionHeading, data, classname }) {
     const Heading = `h${level}`
+
     return (
         <>
-        <section className={`${classname} cardSectionShared`}>
-            <Heading>{sectionHeading}</Heading>
-            <ul className={`${classname}__list cardSectionShared__list`}>
-                {data.map((entry) => {
-                    return (
-                        <InfoCard classname={classname} key={entry.title} title={entry.title} content={entry.content} extra={entry.extra} img={entry.asset}/>
-                    )
-                })}
-            </ul>
-        </section>
+            <section className={`${classname} cardSectionShared`}>
+                <div className={`${classname}__heading`}>
+                    <Heading>{sectionHeading}</Heading>
+                    {classname === "adopt" ? (<p>I øjeblikket {data.length} dyr</p>) : ("")}
+                </div>
+
+                <CardSectionList classname={classname} data={data} />
+
+            </section>
         </>
     )
 }
