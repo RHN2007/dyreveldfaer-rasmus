@@ -3,6 +3,10 @@ import CardSection from "@/components/CardSection/CardSection";
 import Nyhedsbrev from "@/components/Nyhedsbrev/Nyhedsbrev";
 import fetchData from "@/hooks/fetchData";
 
+export const metadata = {
+    title: "Bliv frivillig"
+}
+
 export default async function VolunteerPage() {
 
     const data = await fetchData("http://localhost:4000/api/v1/volunteers")

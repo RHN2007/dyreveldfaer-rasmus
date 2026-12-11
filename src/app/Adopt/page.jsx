@@ -3,6 +3,10 @@ import CardSection from "@/components/CardSection/CardSection";
 import Nyhedsbrev from "@/components/Nyhedsbrev/Nyhedsbrev";
 import fetchData from "@/hooks/fetchData";
 
+export const metadata = {
+    title: "Adopter et dyr"
+}
+
 export default async function AdoptPage() {
     const data = await fetchData("http://localhost:4000/api/v1/animals")
     return (
