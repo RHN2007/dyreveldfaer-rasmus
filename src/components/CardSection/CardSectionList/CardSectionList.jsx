@@ -14,7 +14,7 @@ export default function CardSectionList({data, classname}) {
             <ul className={`${classname}__list cardSectionShared__list`}>
                 {shownData.map((entry) => {
                     return (
-                        <InfoCard classname={classname} key={entry.title ? (entry.title) : (entry.name)} title={entry.title ? (entry.title) : (entry.name)} content={entry.content ? (entry.content) : (entry.description)} extra={entry.extra} img={entry.asset} age={entry.age} />
+                        <InfoCard classname={classname} key={entry.title ? (entry.title) : (entry.name)} title={entry.title ? (entry.title) : (entry.name)} content={entry.content ? (entry.content) : (entry.description)} id={entry.id} extra={entry.extra} img={entry.asset} age={entry.age} />
                         /* burde muligvis laves om... */
                     )
                 })}

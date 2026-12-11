@@ -1,0 +1,41 @@
+.animaldetails {
+    padding-inline: 4rem;
+}
+
+.animaldetails__wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    min-height: clamp(20rem, 35rem, 40rem);
+    margin-block: 1rem;
+}
+
+.animaldetails__figure {
+    padding: rem;
+    border-radius: 2rem;
+    width: 100%;
+    height: 100%;
+}
+
+.animaldetails__figure img {
+        border-radius: 2rem;
+
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.animaldetails__content {
+    display: grid;
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: 2rem;
+    background-color: var(--secondary-color);
+    border-radius: 2rem;
+}
+
+.animaldetails__content__list {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}

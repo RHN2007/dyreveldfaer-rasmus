@@ -2,6 +2,7 @@ import { Inter } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header/Header";
 import Footer from "@/components/Footer/Footer";
+import { Suspense } from "react";
 
 const InterSans = Inter({
   variable: "--font-inter",
@@ -23,7 +24,9 @@ export default function RootLayout({ children }) {
       className={`${InterSans.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
+        <Suspense fallback={null}>
         <Header />
+        </Suspense>
         {children}
         <Footer/>
       </body>
