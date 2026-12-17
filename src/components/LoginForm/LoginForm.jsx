@@ -4,20 +4,21 @@ import handleLogin from "./LoginFormAction"
 import { useActionState } from "react"
 
     const formInfo = {
-        email: "",
+        username: "",
         password: "",
         errors: undefined,
     }
 
 export default function LoginForm() {
-    const [state, action, pending] = useActionState(handleLogin, formInfo )
+    const [state, action, pending] = useActionState( handleLogin, formInfo )
 
     return (
         <>
             <form action={action}>
-                <label htmlFor="email">Email</label>
-                <input type="email" name="email" placeholder="Email" defaultValue={state.email}/> {/* I videoen på teams er det umiddelbart name, på figmaen siger den email, jeg holder den til email for nu... */}
-                {state.errors?.email ? (state.errors.email) : ("")}
+                {state.errors?.formError ? (state.errors.formError) : ("")}
+                <label htmlFor="username">Brugernavn</label>
+                <input type="text" name="username" placeholder="Brugernavn" defaultValue={state.username}/>
+                {state.errors?.username ? (state.errors.username) : ("")}
                 <label htmlFor="password">Password</label>
                 <input type="password" placeholder="Password" name="password" />
                 {state.errors?.password ? (state.errors.password) : ("")}
