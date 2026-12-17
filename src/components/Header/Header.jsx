@@ -19,6 +19,8 @@ export default function Header() {
                         <NavLink destination={"/Volunteer"} text={"Bliv frivillig"} />
 
                         <NavLink destination={"/Adopt"} text={"Adopter et dyr"} />
+
+                        <NavLink destination={"/Login"} text={"Login"} />
                     </ul>
                 </nav>
             </header>
